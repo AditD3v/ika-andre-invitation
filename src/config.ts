@@ -174,7 +174,7 @@ export const wedding = {
       overlay: "countdown",
       overlayPosition: {
         x: 50,
-        y: 81,
+        y: 85,
         width: 64,
       },
     },
